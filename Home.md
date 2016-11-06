@@ -14,3 +14,5 @@ This is my start on a project to create some kind of box that I can plug a MIDI 
 
 ## Approaches
 * http://www.samplerbox.org/ looks the best so far
+ * RPi, USB+DIN, piano voices available
+ * Add-on audio i/f - can I get balanced output from this?
