@@ -23,6 +23,6 @@ This is my start on a project to create some kind of box that I can plug a MIDI 
  *  Probably not necessary as I would usually be close to the monitors
 
 ## Approaches
-* http://www.samplerbox.org/ looks the best so far
+* http://www.samplerbox.org/ is exactly what I am thinking. Just do this?!
  * RPi, USB+DIN, piano voice available
  * Add-on audio i/f - can I get balanced output from this?
