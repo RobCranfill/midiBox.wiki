@@ -12,7 +12,7 @@ connect.sh
 
 #Useful stuff
 
-View notes going around: (must grep out the 'Active Sensing' crap)
+View notes going around: (use grep to filter out the 'Active Sensing' messages)
 
-    aseqdump -p 24 | grep note
+    aseqdump -p e-drum | grep note
 
