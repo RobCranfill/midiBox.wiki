@@ -6,26 +6,31 @@ The overall approach is this:
  * Program the MPKmini to use appropriate notes and Program Change messages for the SR-16.
 
 ## DM6
+### Default pad/node assignments
 The DM6 pad/note assignments are not changed at all (you can't).
+
+The following were found via  (found using `aseqdump -p e-drum | grep note`)
 
     Pad      Note
     -------  ----
-    snare    38
-    rimshot  40
-    tom 1    48
-    tom 2    45
-    tom 3    43
-    kick     36
-    Hi-hat   46
+    snare     38
+    rimshot   40
+    tom 1     48
+    tom 2     45
+    tom 3     43
+    kick      36
+    HH open   46
+    HH closed 42
+    HH pedal  44
     crash    49
     ride     51
 
 
-DM6 must be in MIDI mode:
+DM6 must be in MIDI "GM" mode:
 
 To select the MIDI output format:
   1. Press PATTERN to enter Pattern Select Mode.
-  2. Press VALUE +/- to select "P–N" (internal format, the default setting) or "––N" (GM format).
+  2. Press VALUE +/- to select "P–N" (internal format, the default setting) or **"––N" (GM format)**.
 
 
 ## SR-16
