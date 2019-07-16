@@ -22,8 +22,8 @@ The following were found via  (found using `aseqdump -p e-drum | grep note`)
     HH open   46
     HH closed 42
     HH pedal  44
-    crash    49
-    ride     51
+    crash     49
+    ride      51
 
 
 DM6 must be in MIDI "GM" mode:
