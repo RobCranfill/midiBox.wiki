@@ -6,16 +6,20 @@ The overall approach is this:
  * Program the MPKmini to use appropriate notes and Program Change messages for the SR-16.
 
 ## DM6
-The DM6 is not changed at all.
+The DM6 pad/note assignments are not changed at all (you can't).
 
-	snare	D2
-	HH	A#2
-	crash	C#3
-	tom 1	C3
-	tom 2	A2
-	tom 3	G2
-	ride	D#3
-	kick    ???
+    Pad      Note
+    -------  ----
+    snare    38
+    rimshot  40
+    tom 1    48
+    tom 2    45
+    tom 3    43
+    kick     36
+    Hi-hat   46
+    crash    49
+    ride     51
+
 
 DM6 must be in MIDI mode:
 
@@ -25,22 +29,22 @@ To select the MIDI output format:
 
 
 ## SR-16
- (from p 44 SR-16 ref man)
+### Default pad/node assignments (from p 44 SR-16 ref man)
 
-    Drum Pad  Note  Piano
-    --------- ----  -----
-    Kick      036   C1
-    Snare     038   D1
-    Tom1      048   C2
-    Tom2      045   A1
-    Tom3      041   F1
-    Ride      051  D#2
-    Crash     049  C#2
-    OpenHH    046  A#1
-    ClosedHH  042  F#1
-    Claps     039  D#1
-    Perc1     065   F3
-    Perc2     067   G3
+    Drum Pad  Note
+    --------- ----
+    Kick      036
+    Snare     038
+    Tom1      048
+    Tom2      045
+    Tom3      041
+    Ride      051
+    Crash     049
+    OpenHH    046
+    ClosedHH  042
+    Claps     039
+    Perc1     065
+    Perc2     067
 
 The standard DM6 notes map correctly for the SR-16, except for
 *  Tom #3 outputs MIDI note 43; the SR-16 default is 41.
