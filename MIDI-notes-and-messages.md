@@ -7,9 +7,10 @@ The overall approach is this:
 
 ## DM6
 ### Default pad/node assignments
-The DM6 pad/note assignments are not changed at all (you can't).
 
-The following were found via  (found using `aseqdump -p e-drum | grep note`)
+The DM6 will be used in MIDI "GM" mode, where the pad/note assignments cannot be changed. Fine.
+
+The following pad/note assignments were found via `aseqdump -p e-drum | grep note`.
 
     Pad      Note
     -------  ----
@@ -25,8 +26,7 @@ The following were found via  (found using `aseqdump -p e-drum | grep note`)
     crash     49
     ride      51
 
-
-DM6 must be in MIDI "GM" mode:
+**The DM6 must be in MIDI "GM" mode**
 
 To select the MIDI output format:
   1. Press PATTERN to enter Pattern Select Mode.
