@@ -17,6 +17,13 @@ The DM6 is not changed at all.
 	ride	D#3
 	kick    ???
 
+DM6 must be in MIDI mode:
+
+To select the MIDI output format:
+  1. Press PATTERN to enter Pattern Select Mode.
+  2. Press VALUE +/- to select "P–N" (internal format, the default setting) or "––N" (GM format).
+
+
 ## SR-16
  (from p 44 SR-16 ref man)
 
