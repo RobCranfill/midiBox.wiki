@@ -2,7 +2,7 @@
 
 The overall approach is this: 
  * The DM6 is not changed at all.
- * Program the SR-16 to use the appropriate MIDI notes that the DM6 puts out. (This is only one note, Tom 3.)
+ * Program the SR-16 to use the appropriate MIDI notes that the DM6 puts out. (This is only needed for one note: Tom 3.)
  * Program the MPKmini to use appropriate notes and Program Change messages for the SR-16.
 
 ## DM6
